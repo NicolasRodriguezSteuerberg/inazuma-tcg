@@ -17,3 +17,6 @@ control de concurrencia y arquitectura limpia.
 - **Core**: Java, Spring Boot
 - **Persistencia**: PostgreSQL
 - **Tiempo Real**: Websockets (STOMP) + Redis Pub/Sub
+
+## Documentación
+[Ver documentación](docs/)
