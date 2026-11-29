@@ -1,6 +1,6 @@
 package com.inazuma_tcg.backend.catalog.api.dto;
 
-public record PlayerStats(
+public record PlayerStatsDto(
     Integer kick,
     Integer body,
     Integer control,

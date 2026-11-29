@@ -1,11 +1,13 @@
 package com.inazuma_tcg.backend.catalog.api.dto;
 
 import com.inazuma_tcg.backend.catalog.api.enums.Affinity;
+import com.inazuma_tcg.backend.catalog.api.enums.Position;
 
 public record PlayerDTO(
+    String id,
     String name,
-    String slug,
     Affinity affinity,
-    PlayerStats stats
+    Position position,
+    PlayerStatsDto stats
 ) {
 }
